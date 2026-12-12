@@ -1,4 +1,4 @@
-# S-BAR-PRACTICE-AGENT-import anthropic
+# S-BAR-PRACTICE-AGENT
 
 # The doctor's instructions: this is the "brain" of the agent
 SYSTEM_PROMPT = """You are a busy doctor receiving a phone call from a nursing student
